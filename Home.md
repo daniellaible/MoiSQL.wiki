@@ -5,5 +5,5 @@ You can use it as a manual, however there is not much to write about at the mome
 
 Here we have video list: [Video](https://github.com/daniellaible/MoiSQL/wiki/Videos)
 
-Here are the notes on all the ideas: [IDEA](https://github.com/daniellaible/MoiSQL/wiki/Ideas) 
+Here are the notes on all the ideas: [Idea](https://github.com/daniellaible/MoiSQL/wiki/Ideas) 
 
