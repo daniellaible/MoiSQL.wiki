@@ -11,3 +11,4 @@ Here is just a list on all the ideas I have for the project.
 * all communications should be secure - thinking about public and private key pairs
 * thinking about indexing numerical data by default - it uses more RAM, however the access with a where clause will be very fast
 * using unmanaged memory to have faster access to the memory - use Memory interface instead of ByteBuffer
+* accessing the next sequentiell id we need to save the last used id in the table. Do we store ids of rows that were deleted, so we can re-use them quickly? 
