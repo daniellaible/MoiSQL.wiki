@@ -11,4 +11,4 @@ Here is a list of all the Youtube videos, in which I do explain the code
 * 007 - The one where we do tests 
 * 008 - The one where we save a table 
 * 009 - The one where we index numerals 
-* 0010 - The one where we create a database 
+* 010 - The one where we create a database 
