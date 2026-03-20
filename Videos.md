@@ -6,7 +6,7 @@ Here is a list of all the Youtube videos, in which I do explain the code
 * 002 - [The one with the datatypes](https://youtu.be/oPem407vZ1o) (Release date: 15.03.2026)
 * 003 - The one were we insert into table (Release date: 22.03.2026)
 * 004 - The one were we delete from a table (Release date: 29.03.2026)
-* 005 - The one where we save a table
+* 005 - The one where we save a table (Release date: 05.04.2026)
 * 006 - The one with texts 
 * 007 - The one where we do tests 
 * 008 - The one where we save a table 
